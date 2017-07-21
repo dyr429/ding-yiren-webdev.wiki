@@ -14,14 +14,21 @@ Professional music critics is the last but not lease role in MUSIKER. Critics ca
 # Problem Statement
 
 The traditional pattern in music industry is that the musician looking for publisher and publisher trying to find good musician and work, after the cooperation between publisher and musician, a song or an album could be released in music platform. After that, public has access to it and critic could start writing comment and rating. 
+
 For music listeners, sometimes they get bored by mainstream music, but they find it troublesome to find new, non-mainstream music. They always want to access newly released music as soon as possible.
+
 For undiscovered musicians, it is also tough to cooperate with large music publisher and get their songs published in main music stream platform and listened by normal music listeners. 
+
 For music publishers, it always cost lots of resources to discover popular songs and musicians with great potential. On our platform, we want to remove the burden of advertising and marketing, enable users to explore a music world with all kinds of music styles, support undiscovered musicians to publish their songs and help publishers find future super star.
+
 For music critics, lots of comments says that they make their comments and rating based on public's response. If they can make reasonable comment and rating before the music getting popular, they can be proved to be an outstanding critic.
 # Proposed Solution
 We proposed a new music platform to change the routine in music industry. In our platform, musicians are able to upload their music whenever they want. They don't have to wait until a publisher cooperate with them. Every users have access to their music once they upload it. All users could listen, rating and comment uploaded music. Publishers could find promising songs and buy the copyright of it directly. And Critics could make comment and rating when a song is just uploaded. 
+
 For publishers, our platform is a perfect place to discover the future popular songs and musicians. Our statistics will be a nice reference for the popularity of a song. 
+
 For general listeners, our platform will be a place that they can discover and listen to latest and non-mainstream music, which they will not be able to listen in any other music platform.
+
 For critics, our platform is the best place they can prove they have good taste and insight. They can be popular and have lots of followers. Their professional music reviews will also be a very important reference for publishers and general users to discover future music stars.
 
 # Potential APIs We May Use
