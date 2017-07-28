@@ -66,7 +66,7 @@ D3.js library will be used for statistic data visualization.
 * Publisher: All functions that musicians have except comment and rate, buy music uploaded by musician, set price to published music, give offer to musician to buy their music. 
 * Critic: All functions that general users have, make highlighted, professional comment and rate to music.
 * Administrator: Listen music stream, create and edit playlist, edit or delete all music that uploaded by musicians, monitor and cancel all transactions, block all kind of users except administrator.
-* Relations among Human Users
+# Relations among Human Users
 * All non-anonymous users could follow listener, musician and critic. They can view and play music in their playlist. Critic and musicians` popularity can be determined by their followers.
 
 * General users can give comments and rates to musicians and critic.
