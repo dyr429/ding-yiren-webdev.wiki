@@ -1,4 +1,4 @@
-![UML](https://drive.google.com/a/husky.neu.edu/file/d/0B0Z3KBpChduAUDZQLWRGWU5yWE0/view?usp=sharing)
+![UML](https://drive.google.com/open?id=0B0Z3KBpChduAUDZQLWRGWU5yWE0)
 
 # Relations among Human Users
 * All non-anonymous users could follow listener, musician and critic. They can view and play music in their playlist. Critic and musicians` popularity can be determined by their followers.
