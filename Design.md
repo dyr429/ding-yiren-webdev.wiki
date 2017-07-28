@@ -8,7 +8,7 @@
 * Publisher could buy songs from musician, publisher will give musician an offer and musicians will have a certain time to response.
 * Musician could sell songs to publisher.
 * Administrator could block any kind of users for a certain time, in this period, users cannot login.
-* Administrator could delete any kind of 'use`' account except 'administrators`' account
+* Administrator could delete any kind of use' account except administrators' account
 * Administrator could check and cancel the transaction between musician and publisher.
 # Relations between Human Users and Domain Objects
 * General User could listen to a song.
