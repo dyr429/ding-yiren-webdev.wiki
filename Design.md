@@ -1,4 +1,4 @@
-![UML](https://www.flickr.com/gp/107967068@N03/00248Q)
+![UML](https://farm5.staticflickr.com/4306/36230303815_ff3bb5acc3_k.jpg)
 
 # Relations among Human Users
 * All non-anonymous users could follow listener, musician and critic. They can view and play music in their playlist. Critic and musicians` popularity can be determined by their followers.
