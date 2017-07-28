@@ -1,4 +1,4 @@
-![UML](https://drive.google.com/open?id=0B0Z3KBpChduAUDZQLWRGWU5yWE0)
+![UML](https://www.flickr.com/gp/107967068@N03/00248Q)
 
 # Relations among Human Users
 * All non-anonymous users could follow listener, musician and critic. They can view and play music in their playlist. Critic and musicians` popularity can be determined by their followers.
@@ -11,8 +11,8 @@
 * Administrator could delete any kind of uses` account except administrators` account
 * Administrator could check and cancel the transaction between musician and publisher.
 # Relations between Human Users and Domain Objects
-* Listener could listen to a song.
-* Listener could create/edit/like/delete a playlist.
+* General User could listen to a song.
+* General User could create/edit/like/delete a playlist.
 * Musician could upload/edit/delete a song.
 * Musician could accept or reject a transaction.
 * Publisher could launch a transaction.
