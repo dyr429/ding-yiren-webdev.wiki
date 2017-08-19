@@ -32,7 +32,7 @@
 *  User can visit a song's detail page by clicking the name of the song on the explore page.
 Searching a third party API and display summary results
 
-* A publisher can click the "search" button on the left menu. In this page, the publisher can type the content he wants to search a third party API.
+* A publisher can click the "search" button on the left menu. In this page, the publisher can type the content he wants to ## search a third party API.
 
 ## Interaction with third party API contents
 
