@@ -10,7 +10,7 @@
 
 * dan/dan: is a publisher, who can follow and unfollow other musicians on the followee's detail page, and is able to see following musicians on the homepage.
 
-## User can see visit a musician or critic's detail page by clicking the name of the corresponding musician or critic on the explore page. The explore page can be entered by hitting the bottom right button on the homepage.
+*  User can see visit a musician or critic's detail page by clicking the name of the corresponding musician or critic on the explore page. The explore page can be entered by hitting the bottom right button on the homepage.
 User to domain object relations
 
 * A general user can create and modify playlists on his homepage.
