@@ -10,6 +10,8 @@
 
 * dan/dan: is a publisher, who can follow and unfollow other musicians on the followee's detail page, and is able to see following musicians on the homepage.
 
+* admin/admin is a administrator, who can view, edit and delete all users and reviews
+
 *  User can see visit a musician or critic's detail page by clicking the name of the corresponding musician or critic on the explore page. The explore page can be entered by hitting the bottom right button on the homepage.
 ## User to domain object relations
 
