@@ -1,4 +1,7 @@
 # Detailed instructions about the project
+## Links
+* Project: https://ding-yiren-webdev.herokuapp.com/
+* Youtube: https://www.youtube.com/watch?v=-QMCZLF8p3c&feature=youtu.be
 
 ## User Role and user to user relations:
 
